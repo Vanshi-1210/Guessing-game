@@ -33,7 +33,7 @@ The game logic relies on a standard loop that keeps running until the correct an
 ## 🏃 How to Run Locally
 
 1. **Clone the repository:**
-   git clone https://github.com/YOUR_GITHUB_USERNAME/guessing-game.git
+   git clone [https://github.com/YOUR_GITHUB_USERNAME/guessing-game.git](https://github.com/Vanshi-1210/Guessing-game.git)
 
 2. Navigate to the project folder and open index.html in any modern web browser.
 
